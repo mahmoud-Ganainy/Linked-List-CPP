@@ -1,0 +1,49 @@
+{
+    "tasks": [
+      {
+        "type": "cppbuild",
+        "label": "C/C++: Build Double Linked List",
+        "command": "C:\\msys64\\ucrt64\\bin\\g++.exe",
+        "args": [
+          "-fdiagnostics-color=always",
+          "-g",
+          "${workspaceFolder}\\DblLinkedListAppl.cpp",
+          "${workspaceFolder}\\Static-Type-DoubleLinkedList\\DoubleLinkedList.cpp",
+          "-o",
+          "${workspaceFolder}\\DblLinkedListAppl.exe"
+        ],
+        "options": {
+          "cwd": "${workspaceFolder}"
+        },
+        "problemMatcher": ["$gcc"],
+        "group": {
+          "kind": "build",
+          "isDefault": false
+        },
+        "detail": "Build double linked list application"
+      },
+      {
+        "type": "cppbuild",
+        "label": "C/C++: Build Single Linked List",
+        "command": "C:\\msys64\\ucrt64\\bin\\g++.exe",
+        "args": [
+          "-fdiagnostics-color=always",
+          "-g",
+          "${workspaceFolder}\\LinkedListAppl.cpp",
+          "${workspaceFolder}\\Static-Type-LinkedList\\LinkedList.cpp",
+          "-o",
+          "${workspaceFolder}\\LinkedListAppl.exe"
+        ],
+        "options": {
+          "cwd": "${workspaceFolder}"
+        },
+        "problemMatcher": ["$gcc"],
+        "group": {
+          "kind": "build",
+          "isDefault": true
+        },
+        "detail": "Build single linked list application"
+      }
+    ],
+    "version": "2.0.0"
+  }

@@ -1,0 +1,57 @@
+{
+    "configurations": [
+      {
+        "name": "C/C++: Debug Double Linked List",
+        "type": "cppdbg",
+        "request": "launch",
+        "program": "${workspaceFolder}\\DblLinkedListAppl.exe",
+        "args": [],
+        "stopAtEntry": false,
+        "cwd": "${workspaceFolder}",
+        "environment": [],
+        "externalConsole": false,
+        "MIMode": "gdb",
+        "miDebuggerPath": "C:\\msys64\\ucrt64\\bin\\gdb.exe",
+        "setupCommands": [
+          {
+            "description": "Enable pretty-printing for gdb",
+            "text": "-enable-pretty-printing",
+            "ignoreFailures": true
+          },
+          {
+            "description": "Set Disassembly Flavor to Intel",
+            "text": "-gdb-set disassembly-flavor intel",
+            "ignoreFailures": true
+          }
+        ],
+        "preLaunchTask": "C/C++: Build Double Linked List"
+      },
+      {
+        "name": "C/C++: Debug Single Linked List",
+        "type": "cppdbg",
+        "request": "launch",
+        "program": "${workspaceFolder}\\LinkedListAppl.exe",
+        "args": [],
+        "stopAtEntry": false,
+        "cwd": "${workspaceFolder}",
+        "environment": [],
+        "externalConsole": false,
+        "MIMode": "gdb",
+        "miDebuggerPath": "C:\\msys64\\ucrt64\\bin\\gdb.exe",
+        "setupCommands": [
+          {
+            "description": "Enable pretty-printing for gdb",
+            "text": "-enable-pretty-printing",
+            "ignoreFailures": true
+          },
+          {
+            "description": "Set Disassembly Flavor to Intel",
+            "text": "-gdb-set disassembly-flavor intel",
+            "ignoreFailures": true
+          }
+        ],
+        "preLaunchTask": "C/C++: Build Single Linked List"
+      }
+    ],
+    "version": "2.0.0"
+  }
